@@ -1,0 +1,9 @@
+djangorestframework
+psycopg2-binary
+python-decouple
+django-filter
+pillow
+djangorestframework-simplejwt
+drf-yasg
+redis
+celery
